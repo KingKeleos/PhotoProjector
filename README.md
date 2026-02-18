@@ -17,4 +17,5 @@ The microservices needed are:
  - User Service
  - Project Service
  - Image Service
- - Events Service
+ - Event Service
+ - Location Service
